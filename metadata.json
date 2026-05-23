@@ -1,0 +1,6 @@
+{
+  "name": "ESAA VMS",
+  "description": "Electric Service Administration Authority Vehicle Management System - A centralized system for vehicle registration, allocation, approval, and maintenance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
